@@ -74,8 +74,8 @@
     <div class="mark">刻</div>
     <h1 data-lang="zh">小刻手帐 Countmin · 隐私政策</h1>
     <h1 data-lang="en">Countmin · Privacy Policy</h1>
-    <div class="meta" data-lang="zh">生效日期：2026 年 11 月 18 日　·　最近更新：2026 年 11 月 23 日</div>
-    <div class="meta" data-lang="en">Effective: November 18, 2026　·　Last updated: November 23, 2026</div>
+    <div class="meta" data-lang="zh">生效日期：2026 年 11 月 18 日　·　最近更新：2026 年 11 月 30 日</div>
+    <div class="meta" data-lang="en">Effective: November 18, 2026　·　Last updated: November 30, 2026</div>
     <div class="langbar">
       <button type="button" data-set-lang="zh">中文</button>
       <button type="button" data-set-lang="en">English</button>
@@ -85,7 +85,7 @@
   <!-- 中文 -->
   <div class="card" data-lang="zh">
     <div class="callout">
-      <strong>一句话总结：</strong>小刻手帐是一款完全在本机运行的时间手帐应用。我们不收集、不分析、不共享你的任何个人信息，也没有账号系统、自有服务器或云同步。你的记录只保存在当前设备；如需跨设备迁移，请自行使用本地备份导出与导入。可选的「小刻手帐 PLUS」内购由 Apple 系统处理，应用不接触任何支付信息。
+      <strong>一句话总结：</strong>小刻手帐是一款以本机为主的时间手帐应用。我们不收集、不分析、不共享你的任何个人信息，也没有账号系统或自有服务器。你的记录默认只保存在当前设备；如需在 iPhone 与 iPad 之间同步，可主动开启「iCloud 同步」（PLUS 功能），数据经 Apple 的 CloudKit 私有数据库存入你自己的 iCloud，开发者无法查看。不开同步时，跨设备迁移请用本地备份导出与导入。可选的「小刻手帐 PLUS」内购由 Apple 系统处理，应用不接触任何支付信息。
     </div>
 
     <h2>一、我们收集哪些信息</h2>
@@ -94,25 +94,26 @@
 
     <h2>二、数据存放在哪里</h2>
     <p>你在使用中产生的全部内容——包括时间记录、倒计时、纪念日、心情笔记、主题偏好和界面设置——默认只保存在你的设备本地存储空间中。卸载应用会一并删除本机数据，且无法恢复，请按需自行备份。</p>
-    <p><strong>纯本机存储，不提供云同步。</strong>小刻手帐不会把你的记录上传到任何服务器或云服务，也不使用 iCloud 或其他键值同步服务。</p>
+    <p><strong>默认纯本机存储，同步完全可选。</strong>默认情况下，小刻手帐不会把你的记录上传到任何服务器或云服务。只有当你主动开启「iCloud 同步」时，记录才会经 Apple 的 CloudKit 私有数据库存入<strong>你自己的 iCloud 账户</strong>；我们不使用任何第三方云服务或自有服务器。</p>
     <ul>
-      <li>所有记录仅保存在<strong>当前设备的本地存储</strong>中，开发者无法读取、访问或导出；</li>
+      <li>未开启同步时，所有记录仅保存在<strong>当前设备的本地存储</strong>中，开发者无法读取、访问或导出；</li>
       <li>应用没有账号系统、没有自有服务器；核心记录功能不申请网络权限；</li>
-      <li>如需在 iPhone 与 iPad 之间迁移，请在旧设备「更多 → 数据管理」导出 JSON 备份，再在新设备导入；</li>
-      <li>导入会覆盖目标设备上的同份数据，请提前自行留好备份。</li>
+      <li>开启同步需为「小刻手帐 PLUS」用户且已登录 iCloud；开启后，同一 Apple 账户下的 iPhone 与 iPad 会自动同步，数据存放在你自己的 iCloud 私有数据库，开发者无法查看；未登录 iCloud、无网络或权限不足时自动保持本机存储，不影响使用；</li>
+      <li>关闭同步只停止后续同步，不会删除本机或云端数据；如需彻底删除云端副本，可在系统 iCloud 设置中管理；</li>
+      <li>不开同步时，如需在 iPhone 与 iPad 之间迁移，请在旧设备「更多 → 数据管理」导出 JSON 备份，再在新设备导入；导入会覆盖目标设备上的同份数据，请提前自行留好备份。</li>
     </ul>
 
     <h2>三、关于照片与相册</h2>
     <p>当你选择用照片作为卡片背景时，应用会通过系统提供的照片选择器读取你<strong>主动选中</strong>的图片。该过程在系统提供的独立环境中完成：</p>
     <ul>
       <li>应用不会申请完整相册访问权限，也无法浏览你未选中的照片。</li>
-      <li>选中的图片压缩后只保存在本机，不会上传到开发者的服务器或第三方服务，也不会自动同步到其他设备。</li>
+      <li>选中的图片压缩后只保存在本机，不会上传到开发者的服务器或第三方服务；只有当你主动开启 iCloud 同步时，才会随整包记录一起存入你自己的 iCloud。</li>
     </ul>
 
     <h2>四、网络与第三方服务</h2>
-    <p>小刻手帐的核心记录功能不需要网络连接：App 自身不发起任何联网请求、不申请网络权限、不含第三方统计、广告或社交登录服务，因此不存在向开发者或第三方共享你的记录的情形。</p>
+    <p>小刻手帐的核心记录功能不需要网络连接：App 不含第三方统计、广告或社交登录服务，不存在向开发者或第三方共享你的记录的情形。唯一的网络用途是你主动开启「iCloud 同步」后，App 通过 Apple 的 CloudKit 与<strong>你自己的 iCloud 私有数据库</strong>通信完成同步；不开同步时 App 不发起任何联网请求。CloudKit 由 Apple 提供，遵循 Apple 的隐私政策。</p>
     <p><strong>关于内购：</strong>小刻手帐免费下载，基础记录与创建功能永久免费。可选的「小刻手帐 PLUS」提供月度订阅（¥3 / 月）、年度订阅（¥28 / 年）与一次性买断（¥58，含未来全部新增内容）三档，不提供免费试用；PLUS 仅解锁四款专属主题（大地探索、头号玩家、粉色记忆、墨银 · 液态金属）与自定义重点色。初始蓝，以及星星 · 初次见面、魔法师 · 百分百、小王子 · 一周年三款福利主题与对应应用图标，均可通过完成小刻瞬间任务永久免费解锁，无需付费。购买、支付、续订、取消与退款全部由 Apple 的 App Store 系统处理，遵循 Apple 的官方政策。小刻手帐不接入任何第三方支付，不接触、不存储你的付款方式、银行卡或账户信息，也无法自行处理退款——相关请求请通过 Apple 官方渠道提交。同一 Apple 账户下 iPhone 与 iPad 共享购买状态；小刻手帐暂不支持 Mac 端。</p>
-    <p>小刻手帐没有云同步，你的记录不存在由系统代行的数据上传。全部核心功能均可离线使用；跨设备迁移依赖你自己导出与导入的本地备份文件。</p>
+    <p>不开同步时，全部核心功能均可离线使用，你的记录不存在由系统代行的数据上传；跨设备迁移依赖你自己导出与导入的本地备份文件。开启 iCloud 同步后，上传仅发生在你自己的 iCloud 私有数据库中，我们无法访问。</p>
 
     <h2>五、儿童隐私</h2>
     <p>小刻手帐不面向 13 岁以下的儿童，也不会有意收集任何儿童的个人信息。如果你发现儿童向我们提供了个人信息，请通过下方方式联系我们，我们会尽快删除。</p>
@@ -123,7 +124,7 @@
       <li>在应用中删除单条记录、笔记或卡片；删除项先进入回收站，保留期后可清空。</li>
       <li>在「更多 → 数据管理」导出 JSON 备份、导入备份，或查看 / 清空回收站。</li>
       <li>在「设置 → 关于」点击「清除所有数据」，会重置本机记录；该操作不可撤销。</li>
-      <li>直接卸载应用会删除本机数据。由于没有云同步，卸载后开发者也无法为你恢复。</li>
+      <li>直接卸载应用会删除本机数据；若此前开启过 iCloud 同步，重新安装并登录同一 Apple 账户后可从你自己的 iCloud 恢复。开发者始终无法为你恢复数据。</li>
     </ul>
     <p>我们没有能力访问、查看、导出或恢复你设备中的这些数据。</p>
 
@@ -140,7 +141,7 @@
   <!-- English -->
   <div class="card" data-lang="en">
     <div class="callout">
-      <strong>In short:</strong> Countmin runs entirely on your device. We do not collect, analyze, or share any of your personal information, and there is no account system, server of our own, or cloud sync. Your records stay on the current device; to move them to another device, export a local backup and import it yourself. The optional "Countmin PLUS" purchase is handled by Apple, and the app never sees your payment information.
+      <strong>In short:</strong> Countmin is a time-journaling app that stores data on your device by default. We do not collect, analyze, or share any of your personal information, and there is no account system or server of our own. Your records stay on the current device by default; to sync between iPhone and iPad, you can opt in to "iCloud Sync" (a PLUS feature), which stores your data in a CloudKit private database in your own iCloud where the developer cannot view it. Without sync, use local backup export/import to move data. The optional "Countmin PLUS" purchase is handled by Apple, and the app never sees your payment information.
     </div>
 
     <h2>1. What information we collect</h2>
@@ -149,25 +150,26 @@
 
     <h2>2. Where your data is stored</h2>
     <p>Everything you create while using the app — time records, countdowns, anniversaries, mood notes, theme preferences, and interface settings — is stored by default only in your device's local storage. Uninstalling the app removes the local data permanently and it cannot be recovered, so please back up as needed.</p>
-    <p><strong>Local-only storage, no cloud sync.</strong> Countmin never uploads your records to any server or cloud service, and does not use iCloud or any key-value sync service.</p>
+    <p><strong>Local storage by default, sync is optional.</strong> By default, Countmin never uploads your records to any server or cloud service. Only when you actively enable "iCloud Sync" are your records stored in <strong>your own iCloud account</strong> via Apple's CloudKit private database; we use no third-party cloud service or server of our own.</p>
     <ul>
-      <li>All records are stored only in <strong>this device's local storage</strong>; the developer cannot read, access, or export them.</li>
+      <li>With sync off, all records are stored only in <strong>this device's local storage</strong>; the developer cannot read, access, or export them.</li>
       <li>There is no account system and no server of our own; core journaling features request no network permission.</li>
-      <li>To migrate between iPhone and iPad, export a JSON backup under "More → Data Management" on the old device and import it on the new one.</li>
-      <li>Importing overwrites the matching data on the target device, so keep your own backup first.</li>
+      <li>Sync requires a "Countmin PLUS" subscription and an iCloud account. Once enabled, iPhone and iPad under the same Apple Account sync automatically, with data stored in your own CloudKit private database where the developer cannot view it; if you are not signed in to iCloud, have no network, or lack permission, the app silently keeps using local storage and remains fully usable.</li>
+      <li>Turning sync off only stops further syncing and does not delete local or cloud data; to remove the cloud copy entirely, manage it in your system iCloud settings.</li>
+      <li>With sync off, to migrate between iPhone and iPad, export a JSON backup under "More → Data Management" on the old device and import it on the new one. Importing overwrites the matching data on the target device, so keep your own backup first.</li>
     </ul>
 
     <h2>3. Photos and the photo library</h2>
     <p>When you choose a photo as a card background, the app reads only the image you <strong>explicitly select</strong> through the system photo picker. This takes place in the system's own isolated environment:</p>
     <ul>
       <li>The app does not request full photo-library access and cannot browse photos you did not select.</li>
-      <li>The selected image is compressed and stored locally only. It is never uploaded to a developer server or third-party service, and is never synced to another device automatically.</li>
+      <li>The selected image is compressed and stored locally only. It is never uploaded to a developer server or third-party service; it is synced to your own iCloud only as part of the full backup when you actively enable iCloud Sync.</li>
     </ul>
 
     <h2>4. Network and third-party services</h2>
-    <p>Countmin's core journaling features require no network connection. The app itself makes no network requests, requests no network permission, and contains no third-party analytics, advertising, or social-login services, so your records are never shared with the developer or any third party.</p>
+    <p>Countmin's core journaling features require no network connection. The app contains no third-party analytics, advertising, or social-login services, so your records are never shared with the developer or any third party. The only network use occurs after you actively enable "iCloud Sync", when the app communicates through Apple's CloudKit with <strong>your own iCloud private database</strong> to complete syncing; with sync off, the app makes no network requests. CloudKit is provided by Apple and follows Apple's privacy policy.</p>
     <p><strong>About in-app purchases:</strong> Countmin is free to download, and basic journaling and creation remain free forever. The optional "Countmin PLUS" offers a monthly subscription (¥3/month), an annual subscription (¥28/year), and a one-time lifetime purchase (¥58, including all future additions), with no free trial; PLUS only unlocks four exclusive themes (Earth Explorer, Player One, Pink Memory, and Ink Silver · Liquid Metal) plus a custom accent color. Original Blue, along with three welfare themes — Star · First Meeting, Magician · Hundred Percent, and Little Prince · First anniversary — and their matching app icons can all be unlocked permanently for free by completing Xiaoke Moment tasks. All purchases, payments, renewals, cancellations, and refunds are processed by Apple's App Store under Apple's official policies. Countmin uses no third-party payment provider and never sees or stores your payment method, card, or account details, and cannot issue refunds itself — please submit such requests through Apple's official channels. Purchases are shared between iPhone and iPad under the same Apple Account; a Mac version is not currently available.</p>
-    <p>Countmin has no cloud sync, and your records are never uploaded on your behalf. All core features work offline; moving data between devices relies on the local backup you export and import yourself.</p>
+    <p>With sync off, all core features work offline and your records are never uploaded on your behalf; moving data between devices relies on the local backup you export and import yourself. With iCloud Sync enabled, uploads go only to your own CloudKit private database, which we cannot access.</p>
 
     <h2>5. Children's privacy</h2>
     <p>Countmin is not directed to children under 13, and we do not knowingly collect any personal information from children. If you believe a child has provided us with personal information, please contact us using the method below and we will delete it promptly.</p>
@@ -178,7 +180,7 @@
       <li>Delete individual records, notes, or cards within the app; deleted items go to a trash and can be emptied after a retention period.</li>
       <li>Use "More → Data Management" to export a JSON backup, import a backup, or view / empty the trash.</li>
       <li>Tap "Clear All Data" under "Settings → About" to reset local records. This cannot be undone.</li>
-      <li>Uninstalling the app deletes local data. With no cloud sync, the developer cannot restore it for you.</li>
+      <li>Uninstalling the app deletes local data; if you had enabled iCloud Sync, reinstalling and signing in with the same Apple Account lets you restore from your own iCloud. The developer can never restore data for you.</li>
     </ul>
     <p>We have no ability to access, view, export, or recover this data on your device.</p>
 
